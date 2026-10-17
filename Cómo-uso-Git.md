@@ -22,15 +22,9 @@ Dejé las opciones por defecto, salvo el editor que viene por defecto que lo cam
 
 
 ## Mi flujo de trabajo
-1. Modifico el archivo de las funciones y añado la función `sumaLucia` desde Visual Studio Code.
-2. En la raíz del proyecto creo las carpetas `.github/workflows/` y dentro el archivo `ci.yml` con su respectivo código
-3. Añado los cambios (equivalente a `git add` en la consola de Git) y hago un `commit and push`.
-(equivalente a `git commit -m "mensaje"` y `git push` en Git) con el titulo de `CI añadidas por Lucia`.
-6. Compruebo en GitHub que se ha subido y también que el flujo de trabajo está bien.
-7. Rompo la función `sumaLucia()`y repito el procedimiento anterior.
-8. Lo soluciono y hago los mismo.
-
-
-## Un problema que tuve
-El único problema que tuve fue que me equivoqué al nombrar la carpeta `.github` y no me salía el `Actions` correctamente. 
-Simplemente volví a hacer el trabajo pero ahora con el nombre de la carpeta correcto
+1. Modifico un archivo en VS Code y lo guardo.
+2. `git status` para ver qué ha cambiado.
+3. `git add .` para añadir todos los cambios al área de ensayo.
+4. `git commit -m "mensaje descriptivo"` para guardar la instantánea.
+5. `git push` para subir los cambios a GitHub.
+6. Compruebo en GitHub que se ha subido y, en la pestaña Actions, que la comprobación sale en verde.
